@@ -1,0 +1,8 @@
+{
+  "name": "controle-de-validade",
+  "compatibility_date": "2026-11-29",
+  "assets": {
+    "directory": "./dist"
+  },
+  "workers_dev": true
+}
