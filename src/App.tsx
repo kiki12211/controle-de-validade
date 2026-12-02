@@ -1,4 +1,4 @@
-// MercadoPro 4.0 - validade de 8 a 30 dias
+// MercadoPro 5.0 - validade de 8 a 30 dias
 import { useEffect, useState, useRef } from 'react';
 type Lote = {dataValidade:string; quantidade:number};
 type Produto = {id:number; nome:string; lotes:Lote[]};
