@@ -1,3 +1,4 @@
+// Atualizacao MercadoPro 2.0
 import { useEffect, useState } from 'react';
 type Lote = {dataValidade:string; quantidade:number};
 type Produto = {id:number; nome:string; lotes:Lote[]};
